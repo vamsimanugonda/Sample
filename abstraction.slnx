@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="abstraction/abstraction.vcxproj" Id="7b56a531-f63c-47f6-95ac-b6ba10bcaa5d" />
+</Solution>
